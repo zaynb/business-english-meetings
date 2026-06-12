@@ -49,5 +49,3 @@ https://youtu.be/njD28Y_Q4c0
 Zaynab Ragab
 
 LinkedIn: https://www.linkedin.com/in/zaynab-ragab-software-tester/
-
-GitHub: [Add your GitHub Profile]
