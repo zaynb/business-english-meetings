@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business English for Meetings – Complete Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #2c5aa0;
+            --light-blue: #e8f1f8;
+            --dark-gray: #333333;
+            --light-gray: #f5f5f5;
+            --white: #ffffff;
+            --accent-blue: #0066cc;
+            --border-color: #d0d0d0;
+            --transition: all 0.3s ease;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark-gray);
+            background-color: var(--white);
+        }
+
+        /* Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            background-color: var(--primary-blue);
+            padding: 1rem 2rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+        }
+
+        nav a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, #1e3f66 100%);
+            color: var(--white);
+            padding: 6rem 2rem;
+            text-align: center;
+            animation: fadeIn 0.8s ease-in;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .cta-button {
+            background-color: #ff6b35;
+            color: var(--white);
+            padding: 1rem 2.5rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+        }
+
+        .cta-button:hover {
+            background-color: #e55a2b;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 107, 53, 0.4);
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Section Styling */
+        section {
+            margin: 3rem 0;
+            animation: slideUp 0.6s ease-out;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            color: var(--primary-blue);
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 3px solid var(--light-blue);
+        }
+
+        /* Accordion Styling */
+        .accordion-item {
+            background-color: var(--white);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .accordion-item:hover {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .accordion-header {
+            background-color: var(--light-gray);
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--primary-blue);
+            transition: var(--transition);
+            user-select: none;
+        }
+
+        .accordion-header:hover {
+            background-color: var(--light-blue);
+        }
+
+        .accordion-header.active {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .accordion-icon {
+            font-size: 1.5rem;
+            transition: var(--transition);
+        }
+
+        .accordion-header.active .accordion-icon {
+            transform: rotate(180deg);
+        }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            padding: 0 1.5rem;
+        }
+
+        .accordion-content.active {
+            max-height: 1000px;
+            padding: 1.5rem;
+        }
+
+        .accordion-content ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .accordion-content li {
+            padding: 0.8rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .accordion-content li:before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: var(--accent-blue);
+            font-weight: bold;
+        }
+
+        .accordion-content strong {
+            color: var(--primary-blue);
+        }
+
+        /* Card Grid */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .card {
+            background-color: var(--white);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            border-color: var(--accent-blue);
+        }
+
+        .card h3 {
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .card p {
+            color: var(--dark-gray);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        .card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Vocabulary Section */
+        .vocab-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .vocab-card {
+            background: linear-gradient(135deg, var(--light-blue) 0%, #f0f8ff 100%);
+            border-left: 4px solid var(--primary-blue);
+            padding: 1.5rem;
+            border-radius: 6px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .vocab-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .vocab-card h4 {
+            color: var(--primary-blue);
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .vocab-card .label {
+            color: #666;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+
+        .vocab-card .meaning {
+            color: var(--dark-gray);
+            margin-bottom: 0.8rem;
+            font-weight: 500;
+        }
+
+        .vocab-card .example {
+            background-color: rgba(44, 90, 160, 0.05);
+            padding: 0.8rem;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            color: var(--dark-gray);
+            font-style: italic;
+        }
+
+        /* Highlight Box */
+        .highlight-box {
+            background-color: var(--light-blue);
+            border-left: 4px solid var(--accent-blue);
+            padding: 1.5rem;
+            border-radius: 4px;
+            margin: 1.5rem 0;
+        }
+
+        .highlight-box strong {
+            color: var(--primary-blue);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 0.5rem;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav a {
+                display: block;
+                text-align: center;
+                padding: 0.5rem 1rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            section h2 {
+                font-size: 1.5rem;
+            }
+
+            .card-grid,
+            .vocab-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .accordion-header {
+                padding: 1rem;
+                font-size: 0.95rem;
+            }
+
+            .accordion-content {
+                padding: 0 1rem;
+            }
+
+            .accordion-content.active {
+                padding: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 1rem;
+            }
+
+            .hero {
+                padding: 3rem 1rem;
+            }
+
+            .hero h1 {
+                font-size: 1.5rem;
+            }
+
+            .cta-button {
+                padding: 0.8rem 1.5rem;
+                font-size: 0.9rem;
+            }
+
+            section h2 {
+                font-size: 1.2rem;
+            }
+
+            nav {
+                padding: 0.5rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#prepare">Prepare</a></li>
+            <li><a href="#opening">Opening</a></li>
+            <li><a href="#leading">Leading</a></li>
+            <li><a href="#clarification">Clarification</a></li>
+            <li><a href="#tough">Tough Q's</a></li>
+            <li><a href="#virtual">Virtual</a></li>
+            <li><a href="#hybrid">Hybrid</a></li>
+            <li><a href="#technical">Technical</a></li>
+            <li><a href="#vocabulary">Vocabulary</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Business English for Meetings</h1>
+        <p>Improve your communication skills in professional meetings</p>
+        <button class="cta-button" onclick="scrollToSection('prepare')">Start Learning</button>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- Section 1: Preparing for a Meeting -->
+        <section id="prepare">
+            <h2>📋 Preparing for a Meeting</h2>
+            
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Questions to Ask Yourself Before a Meeting</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li><strong>What do you want the team to know?</strong> Clarify your key message or update.</li>
+                        <li><strong>What has changed?</strong> Identify new developments or shifts in status.</li>
+                        <li><strong>What is complete?</strong> Highlight finished tasks and achievements.</li>
+                        <li><strong>What still needs to be done?</strong> Outline pending items and next steps.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>How to Report Updates in a Meeting</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li><strong>"Since our last meeting, I've completed the Thomas project as requested."</strong> Use this to report finished work.</li>
+                        <li><strong>"So far, everything is progressing on schedule."</strong> Confirm that things are on track.</li>
+                        <li><strong>"I'm still waiting on a reply from Harold and cannot proceed until I hear from him."</strong> Explain dependencies and delays.</li>
+                        <li><strong>"Unfortunately, I have not made any progress because my computer was down for two full days."</strong> Be honest about setbacks while focusing on solutions.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="highlight-box">
+                <strong>💡 Pro Tip:</strong> Practice your updates before the meeting. Record yourself speaking for one minute, listen to your delivery, and repeat until you feel confident. This builds credibility and ensures clarity.
+            </div>
+        </section>
+
+        <!-- Section 2: Opening a Meeting -->
+        <section id="opening">
+            <h2>🎯 Opening a Meeting</h2>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Opening Elements</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li><strong>Greeting and thank-you:</strong> Set a positive tone from the start.</li>
+                        <li><strong>Introductions:</strong> Ensure everyone knows who is present.</li>
+                        <li><strong>Meeting objective:</strong> Clearly state the purpose and agenda.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Greeting Examples</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li>"Hello everyone!"</li>
+                        <li>"I'd like to thank you all for coming."</li>
+                        <li>"Good morning! I really appreciate you being here today."</li>
+                        <li>"Good afternoon and thanks for joining."</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Introduction Examples</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li>"I'm Zaynab Ragab from Testing and I will be leading today's meeting."</li>
+                        <li>"I'm Zaynab Ragab from Testing and I'll be chairing today's meeting."</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Objective Examples</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li>"We are meeting today to discuss…"</li>
+                        <li>"Today, we're going to talk about…"</li>
+                        <li>"The purpose of our meeting today is…"</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Team and Speaker Introductions</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li><strong>Ask everyone to introduce themselves:</strong> Request name and role.</li>
+                        <li><strong>Example:</strong> "Roger, let's start with introductions."</li>
+                        <li><strong>Highlight speakers:</strong> "Today, we have Harold Smith from Sales presenting on our social media campaign."</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Leading a Meeting -->
+        <section id="leading">
+            <h2>🎤 Leading a Meeting</h2>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Starting Discussion</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li>"The first item on the agenda is…"</li>
+                        <li>"Let's start by discussing…"</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Directing the Conversation</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li>"Rodney, I'd like your thoughts on…"</li>
+                        <li>"Sarah, could you share your opinion?"</li>
+                        <li>"Tom, do you have anything to add?"</li>
+                        <li>"Michelle, what about you?"</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Encouraging Team Members</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li>"Great points! Thanks for your input."</li>
+                        <li>"Good suggestions. Thanks for sharing."</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Expressing Your Opinion</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li>"I think that…"</li>
+                        <li>"I agree with Rodney…"</li>
+                        <li>"I like Michelle's idea about…"</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Moving to Next Agenda Item</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li>"That covers the first item. Next…"</li>
+                        <li>"Let's move on to…"</li>
+                        <li>"Now that we discussed…, let's move on to…"</li>
+                        <li>"Lastly, let's discuss…"</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Asking for Clarification -->
+        <section id="clarification">
+            <h2>❓ Asking for Clarification</h2>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Clarification Phrases</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li>"Could you repeat that?"</li>
+                        <li>"I'm not following, could you explain again?"</li>
+                        <li>"What do you mean by that?"</li>
+                        <li>"Could you speak a bit slower?"</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Confirming Understanding</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li>"So you're suggesting that…?"</li>
+                        <li>"Are you saying that…?"</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Thanking for Clarification</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li>"Thanks for repeating that."</li>
+                        <li>"That was very helpful, thank you."</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Dealing with Tough Questions -->
+        <section id="tough">
+            <h2>💪 Dealing with Tough Questions</h2>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>When You Need Time</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li>"I don't have the numbers right now. I'll email you."</li>
+                        <li>"I'll research and get back to you next week."</li>
+                        <li>"Off the top of my head, I would estimate…"</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>When You Need Time to Think</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li>"That's a great question. Let me think."</li>
+                        <li>"That's interesting. I would say…"</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Handling Different Opinions</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li>"Thanks for sharing. However, I believe…"</li>
+                        <li>"I understand that view, but I think…"</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Virtual Meetings -->
+        <section id="virtual">
+            <h2>💻 Virtual Meetings</h2>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Speaking Phrases</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li>"This is Jane."</li>
+                        <li>"This is Sam speaking."</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Introduction and Instructions</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li><strong>Explain topic:</strong> Provide context for the meeting.</li>
+                        <li><strong>Give instructions:</strong> Mention mute, camera, and other technical settings.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Starting the Meeting</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li>"Let's wait a minute for others to join."</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Sharing Slides</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li>"Please bear with me while I share my screen."</li>
+                        <li>"Can you see my slides?"</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Managing Questions</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li>"Type questions in chat."</li>
+                        <li>"We'll have Q&A at the end."</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Hybrid Meetings -->
+        <section id="hybrid">
+            <h2>🌐 Hybrid Meetings</h2>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Roll Call</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li><strong>Mention in-person and online attendees:</strong> Ensure everyone feels included and acknowledged.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Microphone Instructions</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li><strong>Speak clearly:</strong> Ensure your voice carries to both in-person and remote participants.</li>
+                        <li><strong>Mute when not speaking:</strong> Reduce background noise and distractions.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Assign Moderator</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li><strong>Designate someone to handle chat and questions:</strong> This ensures remote participants are not overlooked.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Balance Participation</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li><strong>Ask both online and in-person members:</strong> Actively solicit input from all participants to prevent "proximity bias."</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Technical Difficulties -->
+        <section id="technical">
+            <h2>⚙️ Technical Difficulties</h2>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Helping Others with Technical Issues</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li><strong>Turn camera on/off:</strong> Guide participants through basic controls.</li>
+                        <li><strong>Mute/unmute:</strong> Help them manage their audio.</li>
+                        <li><strong>Change view:</strong> Assist with display settings.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Background Noise</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li><strong>Ask participants to mute:</strong> Politely request they silence their microphones when not speaking.</li>
+                        <li><strong>Control noise:</strong> Minimize distractions in your own environment.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Sound Issues</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li>"I can't hear you."</li>
+                        <li>"You're breaking up."</li>
+                        <li>"Please repeat."</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Internet Problems</span>
+                    <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-content">
+                    <ul>
+                        <li><strong>Rejoin meeting:</strong> If disconnected, attempt to reconnect.</li>
+                        <li><strong>Change location:</strong> Move to an area with better signal strength.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 9: Vocabulary -->
+        <section id="vocabulary">
+            <h2>📚 Essential Vocabulary</h2>
+
+            <div class="vocab-grid">
+                <div class="vocab-card">
+                    <h4>Daunting</h4>
+                    <div class="label">Adjective</div>
+                    <div class="meaning">Something intimidating or difficult</div>
+                    <div class="example">"Writing a book may seem daunting, but small progress every day helps."</div>
+                </div>
+
+                <div class="vocab-card">
+                    <h4>Facilitate</h4>
+                    <div class="label">Verb</div>
+                    <div class="meaning">To make something easier</div>
+                    <div class="example">"Good coaching can facilitate improvement."</div>
+                </div>
+
+                <div class="vocab-card">
+                    <h4>Plethora</h4>
+                    <div class="label">Noun</div>
+                    <div class="meaning">A large amount or abundance</div>
+                    <div class="example">"We have a plethora of options to choose from."</div>
+                </div>
+
+                <div class="vocab-card">
+                    <h4>Rectify</h4>
+                    <div class="label">Verb</div>
+                    <div class="meaning">To fix a problem</div>
+                    <div class="example">"We need to rectify these errors before the presentation."</div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>Business English for Meetings – Complete Guide</strong></p>
+        <p>Professional Communication Training</p>
+        <p>&copy; 2024 All Rights Reserved</p>
+    </footer>
+
+    <!-- JavaScript for Accordion and Smooth Scrolling -->
+    <script>
+        // Accordion Toggle Function
+        function toggleAccordion(header) {
+            const content = header.nextElementSibling;
+            const isActive = header.classList.contains('active');
+
+            // Close all other accordions in the same section
+            const section = header.closest('section');
+            const allHeaders = section.querySelectorAll('.accordion-header');
+            const allContents = section.querySelectorAll('.accordion-content');
+
+            allHeaders.forEach(h => h.classList.remove('active'));
+            allContents.forEach(c => c.classList.remove('active'));
+
+            // Toggle current accordion
+            if (!isActive) {
+                header.classList.add('active');
+                content.classList.add('active');
+            }
+        }
+
+        // Smooth Scrolling for Navigation Links
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetSection = document.querySelector(targetId);
+
+                if (targetSection) {
+                    targetSection.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Smooth Scrolling for CTA Button
+        function scrollToSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            if (section) {
+                section.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+
+        // Add scroll effect to navigation
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.15)';
+            } else {
+                nav.style.boxShadow = '0 2px 8px rgba(0, 0, 0, 0.1)';
+            }
+        });
+
+        // Expand first accordion item in each section on page load
+        window.addEventListener('load', function() {
+            document.querySelectorAll('section').forEach(section => {
+                const firstHeader = section.querySelector('.accordion-header');
+                if (firstHeader) {
+                    firstHeader.classList.add('active');
+                    firstHeader.nextElementSibling.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
